@@ -1,0 +1,2 @@
+# exam02TPLP002_
+LATIHAN SOAL
